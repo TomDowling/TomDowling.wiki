@@ -1,3 +1,3 @@
 * Home
 * Frontend Coding Standards
-> [HTML](/html-coding-standards)
+ * [HTML](https://github.com/TomDowling/TomDowling/wiki/HTML-Coding-Standards)
