@@ -1,0 +1,1 @@
+The Coding Standards I follow when coding. Please note I didn't directly create these standards but follow and adapted. There will be a references at the bottom for who created the standards.
